@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kamotecute Cheezysnaks</title>
+<link rel="icon" href="Images_kamote/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="kamotecute.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <button class="brand" data-go="home" aria-label="Kamotecute Cheezysnaks home"><img src="Images_kamote/logo.png" alt="Kamotecute Cheezysnaks"></button>
+  <div class="links">
+    <button data-go="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+    <button data-go="about"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>About</span></button>
+    <button data-go="features"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span>Features</span></button>
+    <button data-go="catalog"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Catalog</span></button>
+    <button data-go="promos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/></svg><span>Promotions</span></button>
+    <button data-go="reviews"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Reviews</span></button>
+    <button data-go="contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Contact / Order</span></button>
+    <button data-go="team"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14a5 5 0 0 1 5 5"/></svg><span>Marketing team</span></button>
+  </div>
+  <div class="nav-foot">
+    <button class="cta" data-go="order">Order now</button>
+    <button id="navOut" class="hidden"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span>Log out</span></button>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section class="pg on" id="landing">
+  <div class="hero">
+    <h1><img class="hero-logo" src="Images_kamote/logo.png" alt="Kamotecute Cheezysnaks"></h1>
+    <p class="lead">Crispy kamote on the outside, melty cheese on the inside.</p>
+    <div class="btns center-btns"><button class="cta big" id="startBuy">Start buying</button><button class="ghost light" data-go="catalog">See the menu</button></div>
+  </div>
+  <div class="band">
+    <p class="banner">Order a bigger box and pay less per piece. Every pack comes with a free garlic mayo dip.</p>
+    <div class="strip">
+      <img src="Images_kamote/cheezeballs-12.jpg.png" alt="Box of 12 Cheezeballs"><img src="Images_kamote/cheezesticks-12.jpg.png" alt="Box of 12 Cheezesticks"><img src="Images_kamote/combo-balls.jpg.png" alt="Cheezeballs combo with orange mango drink">
+    </div>
+  </div>
+</section>
+
+<!-- LOGIN / SIGN UP -->
+<section class="pg" id="auth">
+  <div class="card0">
+    <h2 id="authTitle">Log in</h2>
+    <div class="tabs"><button class="chip" id="tabIn" aria-pressed="true">Log in</button><button class="chip" id="tabUp" aria-pressed="false">Sign up</button></div>
+
+    <form id="loginF" class="panel" novalidate>
+      <div class="field"><label for="lem">Email</label><input id="lem" type="email" autocomplete="email"></div>
+      <div class="field"><label for="lpw">Password</label><input id="lpw" type="password" autocomplete="current-password"></div>
+      <p class="msg" id="loginMsg" role="alert"></p>
+      <button class="cta full">Log in</button>
+      <button type="button" class="link" id="forgotLink">Forgot password?</button>
+    </form>
+
+    <form id="signF" class="panel hidden" novalidate>
+      <p class="meta">Fill in your information to create an account.</p>
+      <div class="name2">
+        <div class="field"><label for="sf">First name</label><input id="sf" autocomplete="given-name"></div>
+        <div class="field"><label for="sl">Last name</label><input id="sl" autocomplete="family-name"></div>
+      </div>
+      <div class="field"><label for="sp">Contact number</label><input id="sp" type="tel" inputmode="tel" autocomplete="tel"></div>
+      <div class="field"><label for="sa">Address</label><textarea id="sa" autocomplete="street-address" placeholder="House/Unit No., Street, Barangay, City"></textarea></div>
+      <div class="field"><label for="se">Email account</label><input id="se" type="email" autocomplete="email"></div>
+      <div class="field"><label for="spw">Password (at least 6 characters)</label><input id="spw" type="password" autocomplete="new-password"></div>
+      <p class="msg" id="signMsg" role="alert"></p>
+      <button class="cta full">Send authentication</button>
+    </form>
+
+    <form id="verF" class="panel hidden" novalidate>
+      <p class="meta">We sent a 6-digit authentication code to <strong id="verEmail"></strong> to make sure the account is yours.</p>
+      <p class="meta"><em>Demo mode: use code <strong>123456</strong>.</em></p>
+      <div class="field"><label for="vc">Authentication code</label><input id="vc" inputmode="numeric" maxlength="6"></div>
+      <p class="msg" id="verMsg" role="alert"></p>
+      <button class="cta full">Create account</button>
+    </form>
+
+    <form id="forF" class="panel hidden" novalidate>
+      <p class="meta">Enter your email and we will send a link to reset your password.</p>
+      <div class="field"><label for="fe">Email</label><input id="fe" type="email"></div>
+      <p class="msg ok-msg" id="forMsg" role="status"></p>
+      <button class="cta full">Send reset link</button>
+      <button type="button" class="link" id="backLogin">Back to log in</button>
+    </form>
+  </div>
+</section>
+
+<!-- PRODUCT INTRODUCTION -->
+<section class="pg" id="intro">
+  <div class="box wide">
+    <p class="eyebrow" id="hello"></p>
+    <h1>Welcome to Kamotecute Cheezysnaks</h1>
+    <p class="lead">Cheesy, crunchy and full of flavor. Take a peek at our snacks, then place your order.</p>
+    <div class="cols">
+      <div class="tile"><img class="tile-img" src="Images_kamote/cheezeballs-12.jpg.png" alt="Kamotecute Cheezeballs"><h3>Kamotecute Cheezeballs</h3><p>Golden, crispy kamote balls with a gooey melted cheese center.</p></div>
+      <div class="tile"><img class="tile-img" src="Images_kamote/cheezesticks-12.jpg.png" alt="Kamotecute Cheezesticks"><h3>Kamotecute Cheezesticks</h3><p>Crispy rolled sticks packed with real creamy cheese inside.</p></div>
+      <div class="tile"><img class="tile-img" src="Images_kamote/combo-sticks.jpg.png" alt="Combo Snacks with drinks"><h3>Combo Snacks with drinks</h3><p>5 pcs of your pick with a garlic mayo dip and an orange mango drink.</p></div>
+    </div>
+    <button class="cta big" id="orderBtn">Order Products</button>
+  </div>
+</section>
+
+<!-- PRODUCT MENU -->
+<section class="pg" id="shop">
+  <div class="top">
+    <button class="ghost" id="signOut">Log out</button>
+  </div>
+  <div class="shop">
+    <div>
+      <h2 class="page-h">Our Product Menu</h2>
+      <div id="menu"></div>
+    </div>
+    <aside class="side" aria-label="Your order">
+      <p class="count">Products ordered: <span id="count">0</span></p>
+      <div id="items"></div>
+      <div class="total"><span>Total</span><span id="total"></span></div>
+      <button class="cta full" id="checkout">Check out</button>
+      <p class="meta center-t">Next: sauce add-ons</p>
+    </aside>
+  </div>
+</section>
+
+<!-- SAUCE ADD-ONS -->
+<section class="pg" id="sauce">
+  <div class="box">
+    <h1>Sauce add-ons</h1>
+    <p class="lead">Garlic mayo is our only sauce, and your dip is on us.</p>
+    <div class="tbl">
+      <div class="th">Garlic mayo dip</div>
+      <div class="opt-row"><span>Free dip with your order</span><strong id="freeSauce"></strong></div>
+      <div class="opt-row"><span>Extra garlic mayo dip <small id="extraPrice"></small></span>
+        <div class="qty"><button id="exMinus" aria-label="Fewer extra dips">−</button><span id="exCount">0</span><button id="exPlus" aria-label="More extra dips">+</button></div></div>
+    </div>
+    <div class="btns"><button class="ghost" id="sauceBack">Back to products</button><button class="cta" id="sauceNext">Review order</button></div>
+  </div>
+</section>
+
+<!-- ORDER REVIEW -->
+<section class="pg" id="review">
+  <div class="box">
+    <h1>Review your order</h1>
+    <div id="reviewBody"></div>
+    <h2 class="gap-t">Customer details</h2>
+    <div class="name2">
+      <div class="field"><label for="rn">Name</label><input id="rn"></div>
+      <div class="field"><label for="rp">Contact number</label><input id="rp" type="tel"></div>
+    </div>
+    <div class="field"><label for="rm">Email</label><input id="rm" type="email"></div>
+    <div class="field"><label for="ra">Address</label><textarea id="ra"></textarea></div>
+    <div class="field"><label for="rt">Note for the seller (optional)</label><textarea id="rt"></textarea></div>
+    <p class="msg" id="revMsg" role="alert"></p>
+    <div class="btns"><button class="ghost" id="reviewBack">Back</button><button class="cta" id="reviewNext">Finish order</button></div>
+  </div>
+</section>
+
+<!-- PAYMENT METHOD -->
+<section class="pg" id="pay">
+  <div class="box">
+    <h1>Payment method</h1>
+    <div class="sum"><span>Order total</span><span id="payTotal"></span></div>
+    <label class="opt"><input type="radio" name="pm" value="Cash on delivery" checked> Cash on delivery</label>
+    <label class="opt"><input type="radio" name="pm" value="E-wallet"> E-wallet</label>
+    <div id="ewallet" class="hidden">
+      <p class="meta">Choose your e-wallet</p>
+      <label class="opt"><input type="radio" name="ew" value="GCash"> GCash</label>
+      <label class="opt"><input type="radio" name="ew" value="PayMaya"> PayMaya</label>
+      <label class="opt"><input type="radio" name="ew" value="MariBank"> MariBank</label>
+      <div id="qrBox"></div>
+      <div class="field"><label for="proof">Upload a screenshot of your payment</label><input id="proof" type="file" accept="image/*"></div>
+      <img id="proofPrev" class="prev hidden" alt="Payment screenshot preview">
+    </div>
+    <p class="msg" id="payMsg" role="alert"></p>
+    <div class="btns"><button class="ghost" id="payBack">Back</button><button class="cta" id="placeBtn">Place order</button></div>
+  </div>
+</section>
+
+<!-- RECEIPT -->
+<section class="pg" id="receipt">
+  <div class="box paper">
+    <span class="ok">Order confirmed</span>
+    <h2>Receipt</h2>
+    <div id="rcBody"></div>
+    <div class="btns"><button class="cta" id="rcDone">Continue</button></div>
+  </div>
+</section>
+
+<!-- THANK YOU -->
+<section class="pg center" id="thanks">
+  <div class="box">
+    <img class="thanks-logo" src="Images_kamote/logo.png" alt="">
+    <h1>Thank you for your order!</h1>
+    <p class="lead">We are preparing your snacks. Enjoy!</p>
+    <button class="cta big" id="thDone">Back to the shop</button>
+  </div>
+</section>
+
+<!-- ABOUT THE PRODUCT -->
+<section class="pg" id="about"><div class="wrap">
+  <h1>Where the kamote meets the cheese</h1>
+  <p class="lead">Kamotecute Cheezysnaks turns a humble Filipino sweet potato into a snack you can't stop reaching for.</p>
+  <div class="cols">
+    <div class="tile"><img class="tile-img" src="Images_kamote/cheezeballs-5.jpg.png" alt="Cheezeballs in a cup"><h3>Kamotecute Cheezeballs</h3><p>Golden, crispy kamote balls with a gooey melted cheese center.</p></div>
+    <div class="tile"><img class="tile-img" src="Images_kamote/cheezesticks-5.jpg.png" alt="Cheezesticks in a cup"><h3>Kamotecute Cheezesticks</h3><p>Crispy rolled sticks packed with real creamy cheese inside.</p></div>
+  </div>
+  <p class="meta">Our story: Kamotecute Cheezysnaks is a student-led food venture that transforms affordable, locally sourced sweet potatoes (kamote) into modern, crispy, and cheesy snacks. Made for students and families looking for filling, budget-friendly merienda, we offer customizable Cheezeballs and Cheezesticks paired with free creamy dips—bringing a fun, delicious twist to an everyday Filipino staple.</p>
+</div></section>
+
+<!-- FEATURES AND BENEFITS -->
+<section class="pg" id="features"><div class="wrap">
+  <h1>Why you'll keep ordering</h1>
+  <div class="cols">
+    <div class="tile"><h3>Crispy outside, gooey inside</h3><p>Every piece is fried golden with melted cheese waiting in the middle.</p></div>
+    <div class="tile"><h3>Made from kamote</h3><p>Sweet potato gives a naturally sweet, filling bite that goes well with salty cheese.</p></div>
+    <div class="tile"><h3>Garlic mayo dip in every pack</h3><p>Every serving comes with its own dip, and extra dips are available.</p></div>
+    <div class="tile"><h3>Sizes for every craving</h3><p>A 5 pc cup for one, or a 12 pc or 20 pc box for sharing.</p></div>
+    <div class="tile"><h3>Combos with a drink</h3><p>Pair 5 pcs of balls or sticks with a refreshing orange mango drink.</p></div>
+    <div class="tile"><h3>Order in a few taps</h3><p>Pay with cash on delivery, GCash, PayMaya or MariBank, and get your invoice by email.</p></div>
+  </div>
+</div></section>
+
+<!-- PRODUCT CATALOG AND GALLERY -->
+<section class="pg" id="catalog"><div class="wrap">
+  <h1>Product catalog</h1>
+  <div id="catMenu"></div>
+  <button class="cta" data-go="order">Order now</button>
+  <h2 class="gap-t">Gallery</h2>
+  <div class="gal" id="galleryGrid"></div>
+</div></section>
+
+<!-- PROMOTIONS -->
+<section class="pg" id="promos"><div class="wrap">
+  <h1>Promotions</h1>
+  <div class="cols">
+    <div class="tile promo"><h3>Bigger box, lower price per piece</h3><p>Cheezeballs cost P7.00 each in the 5 pc cup and P5.50 each in the 20 pc box. Cheezesticks drop from P9.00 to P7.00 each.</p></div>
+    <div class="tile promo"><h3>Combo Snacks with drinks</h3><p>5 pcs of Cheezeballs with a drink for P50, or 5 pcs of Cheezesticks with a drink for P65.</p></div>
+    <div class="tile promo"><h3>Free garlic mayo dip</h3><p>One dip comes free with every pack.</p></div>
+  </div>
+  <p class="meta">Running a special this week? [add it here].</p>
+  <button class="cta" data-go="order">Order now</button>
+</div></section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="pg" id="reviews"><div class="wrap">
+  <h1>What customers say</h1>
+  <p class="meta">These are sample testimonials. Replace them with real reviews once customers send them.</p>
+  <div class="cols">
+    <figure class="tile"><span class="badge">Sample</span><blockquote>The cheese just keeps stretching. I finished the whole cup before I got home.</blockquote><figcaption>Sample customer, Cheezeballs</figcaption></figure>
+    <figure class="tile"><span class="badge">Sample</span><blockquote>Super crispy and the garlic mayo goes so well with it. Great for sharing.</blockquote><figcaption>Sample customer, Cheezesticks</figcaption></figure>
+    <figure class="tile"><span class="badge">Sample</span><blockquote>The combo with the orange mango drink is the perfect afternoon snack.</blockquote><figcaption>Sample customer, Combo</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- CONTACT / ORDER -->
+<section class="pg" id="contact"><div class="wrap">
+  <h1>Contact and order</h1>
+  <div class="cols">
+    <div class="tile"><h3>Ready to order?</h3><p>Log in or sign up, pick your snacks and add-ons, and we will email your invoice.</p><button class="cta" data-go="order">Start your order</button></div>
+    <div class="tile"><h3>Reach us</h3><p>Email: [shop email]<br>Phone or text: [contact number]<br>Facebook or Instagram: [page name]<br>Delivery area: [areas you deliver to]</p></div>
+  </div>
+</div></section>
+
+<!-- MARKETING TEAM -->
+<section class="pg" id="team"><div class="wrap">
+  <h1>Meet the marketing team</h1>
+  <div class="cols team-grid">
+    <div class="tile person"><img class="avatar" src="Images_kamote/ULANDAY.png" alt="Portrait of Melvin Ulanday" loading="lazy"><h3>Melvin Ulanday</h3><p>General Manager</p></div>
+    <div class="tile person"><img class="avatar" src="Images_kamote/BANATE.png" alt="Portrait of Mary Ann Banate" loading="lazy"><h3>Mary Ann Banate</h3><p>Assistant Manager</p></div>
+    <div class="tile person"><img class="avatar" src="Images_kamote/CAINONG.png" alt="Portrait of Ralphy Jhed Cainong" loading="lazy"><h3>Ralphy Jhed Cainong</h3><p>Marketing &amp; Social Media Lead</p></div>
+    <div class="tile person"><img class="avatar" src="Images_kamote/OLASO.png" alt="Portrait of Rozz Roi Olaso" loading="lazy"><h3>Rozz Roi Olaso</h3><p>Events &amp; Community Coordinator</p></div>
+    <div class="tile person"><img class="avatar" src="Images_kamote/GALABIN.png" alt="Portrait of Tricia Mae Galabin" loading="lazy"><h3>Tricia Mae Galabin</h3><p>Kitchen &amp; Merchandise Manager</p></div>
+  </div>
+</div></section>
+
+<script src="data.js"></script>
+<script src="email-template.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
